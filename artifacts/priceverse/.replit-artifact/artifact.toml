@@ -1,0 +1,28 @@
+kind = "web"
+previewPath = "/"
+title = "PriceVerse"
+description = "A modern shopping price comparison homepage that helps people discover trending deals across popular stores."
+version = "1.0.0"
+id = "artifacts/priceverse"
+router = "path"
+
+[[services]]
+name = "web"
+paths = [ "/" ]
+localPort = 21504
+
+[services.development]
+run = "pnpm --filter @workspace/priceverse run dev"
+
+[services.production]
+build = [ "pnpm", "--filter", "@workspace/priceverse", "run", "build" ]
+serve = "static"
+publicDir = "artifacts/priceverse/dist/public"
+
+[[services.production.rewrites]]
+from = "/*"
+to = "/index.html"
+
+[services.env]
+PORT = "21504"
+BASE_PATH = "/"

@@ -1,6 +1,6 @@
-# [Project name]
+# PriceVerse
 
-_Replace the heading above with the project's name, and this line with one sentence describing what this app does for users._
+Price comparison homepage for discovering smarter deals across popular shopping stores.
 
 ## Run & Operate
 
@@ -22,19 +22,26 @@ _Replace the heading above with the project's name, and this line with one sente
 
 ## Where things live
 
-_Populate as you build — short repo map plus pointers to the source-of-truth file for DB schema, API contracts, theme files, etc._
+- `artifacts/priceverse` — the frontend-only PriceVerse homepage
+- `lib/api-spec/openapi.yaml` — shared API contract, reserved for future backend work
+- `artifacts/api-server` — shared API server, not used by the first PriceVerse homepage
 
 ## Architecture decisions
 
-_Populate as you build — non-obvious choices a reader couldn't infer from the code (3-5 bullets)._
+- The first milestone is intentionally frontend-only, using curated local mock data; backend price feeds come later.
+- The homepage is kept at the root route so it is immediately visible in the Replit preview.
 
 ## Product
 
-_Describe the high-level user-facing capabilities of this app once they exist._
+- Discover shopping categories and popular stores
+- Search and filter curated trending deals
+- Save products locally during the current session
+- Switch between light and dark themes
+- Use responsive navigation on mobile and desktop
 
 ## User preferences
 
-_Populate as you build — explicit user instructions worth remembering across sessions._
+- The user is a beginner and prefers step-by-step explanations before and after implementation.
 
 ## Gotchas
 
